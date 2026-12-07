@@ -1,0 +1,7 @@
+{
+  "customer_name": "測試公司",
+  "title": "報表無法下載",
+  "description": "點擊下載後沒有反應。",
+  "status": "resolved",
+  "solution": "修正下載功能後，已確認正常。"
+}
