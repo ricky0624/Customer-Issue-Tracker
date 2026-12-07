@@ -1,0 +1,27 @@
+# npm 安裝的套件與前端建置產物
+node_modules/
+dist/
+
+# 本機環境設定，保留可提交的範例檔
+.env
+.env.*
+!.env.example
+
+# 資料庫與 LINE 的實際機密設定
+/backend/config/database.php
+/backend/config/line.php
+
+# 執行紀錄
+*.log
+
+# 臨時 Demo 使用的前端建置產物
+/line-webhook/index.html
+/line-webhook/assets/
+/line-webhook/favicon.ico
+
+# 本機建立的獨立展示版本
+/.public-release/
+
+# 本機規劃與學習紀錄
+/PROJECT_PLAN.md
+/project_plan.md
